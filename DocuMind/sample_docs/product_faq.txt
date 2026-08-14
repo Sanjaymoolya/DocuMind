@@ -1,0 +1,25 @@
+Product FAQ — CloudSync Enterprise
+
+What is CloudSync Enterprise?
+
+CloudSync Enterprise is a cloud-based file synchronization and backup platform designed for organizations with 50 or more employees. It offers real-time file sync across devices, automatic version history, and end-to-end encryption for all stored data.
+
+What are the storage limits?
+
+Each user account on the Enterprise plan includes 2 TB of cloud storage, with the option to purchase additional storage in 1 TB increments. Team-wide storage pools can be configured by administrators to share unused capacity across the organization.
+
+How does data security work?
+
+All files are encrypted using AES-256 encryption both at rest and in transit. CloudSync Enterprise is compliant with SOC 2 Type II and ISO 27001 standards. Administrators can enforce two-factor authentication for all users and configure IP-based access restrictions.
+
+What integrations are supported?
+
+CloudSync Enterprise integrates with Microsoft 365, Google Workspace, Slack, and Salesforce. A REST API is also available for custom integrations, along with webhooks for real-time event notifications such as file uploads or permission changes.
+
+What is the pricing model?
+
+Pricing is per-seat, billed annually, with volume discounts available for organizations exceeding 200 seats. A 30-day free trial is available for new enterprise customers, and onboarding support is included for accounts with 100 or more seats.
+
+What support options are available?
+
+Standard support includes email and chat support with a 24-hour response time. Premium support, available as an add-on, includes a dedicated account manager and a 4-hour response time SLA for critical issues.
